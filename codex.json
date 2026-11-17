@@ -1,0 +1,42 @@
+{
+  "codexVersion": "0.169.0",
+  "targetLayer": "full",
+  "arm64-v8a-ubuntu.7z": {
+    "url": "https://github.com/goldenduo/CodexAndroidRelease/releases/download/v2026.11.17-codex-0.169.0-candidate1/arm64-v8a-ubuntu.7z",
+    "md5": "fc58dba4b8acf7e70cd702a59cb7c38b",
+    "sha256": "6cdc5a56ebef12352a1dec997302f6923f770714754e0ac5f9c93bfe5c2f1368",
+    "size": 21809395
+  },
+  "arm64-v8a-lite.7z": {
+    "url": "https://github.com/goldenduo/CodexAndroidRelease/releases/download/v2026.11.17-codex-0.169.0-candidate1/arm64-v8a-lite.7z",
+    "md5": "c83bae1eb9b13c6d8b46fefa12ab4597",
+    "sha256": "41f50f7870f24cab23e49b6eb5dc80f7d3b6a8a7b9cf653d8384072acadf602b",
+    "size": 661429217
+  },
+  "arm64-v8a-standard.7z": {
+    "url": "https://github.com/goldenduo/CodexAndroidRelease/releases/download/v2026.11.17-codex-0.169.0-candidate1/arm64-v8a-standard.7z",
+    "md5": "487b56adc602337bbe944131396190a7",
+    "sha256": "ac92c85ff68db359d0e2ab4b383f966e2a91cd482a47b6c391dd7b4f1a8e76a3",
+    "size": 13945106
+  },
+  "arm64-v8a-full.7z": {
+    "url": "https://github.com/goldenduo/CodexAndroidRelease/releases/download/v2026.11.17-codex-0.169.0-candidate1/arm64-v8a-full.7z",
+    "md5": "19a1b89ce5d0c9d074a2c8b7e8822e07",
+    "sha256": "6428ec6a2d9489ca10172f8e082399c14af594ebbe672b6d9abae7378023c5f7",
+    "size": 219037125
+  },
+  "schemaVersion": 4,
+  "webRuntime": {
+    "version": "a4d6ee7eefc9",
+    "url": "https://github.com/goldenduo/CodexAndroidRelease/releases/download/v2026.11.17-codex-0.169.0-candidate1/codex-web.tgz",
+    "sha256": "a4d6ee7eefc9a5f40cc5b8c3adc2284c1e56009a2fd2b2def8e8e2a5d8ec1cff",
+    "size": 44945793,
+    "delivery": "github-release",
+    "architecture": "linux-arm64"
+  },
+  "runtime": {
+    "name": "codex",
+    "version": "0.169.0",
+    "openChamberDelivery": "github-release"
+  }
+}
