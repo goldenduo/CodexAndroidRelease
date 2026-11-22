@@ -27,10 +27,10 @@
   },
   "schemaVersion": 4,
   "webRuntime": {
-    "version": "a4d6ee7eefc9",
-    "url": "https://github.com/goldenduo/CodexAndroidRelease/releases/download/v2026.11.17-codex-0.169.0-candidate1/codex-web.tgz",
-    "sha256": "a4d6ee7eefc9a5f40cc5b8c3adc2284c1e56009a2fd2b2def8e8e2a5d8ec1cff",
-    "size": 44945793,
+    "version": "8c1539676126",
+    "url": "https://github.com/goldenduo/CodexAndroidRelease/releases/download/v2026.11.22-codex-web-8c1539676126/codex-web.tgz",
+    "sha256": "8c15396761264daa874c93f758904d0eb350b795a1e17b8dfae88fd0a2e0934c",
+    "size": 44900719,
     "delivery": "github-release",
     "architecture": "linux-arm64"
   },
